@@ -32,6 +32,23 @@ Repository ini berisi kode sumber modul praktikum dan penyelesaian tugas/challen
 - `challenge.py`: Solusi resmi studi kasus [challenge.pdf](./Pertemuan%205/challenge.pdf) (menghitung total biaya bensin SPBU menggunakan fungsi dengan return).
 - `soal/`: Kumpulan 60 berkas Python mandiri terpisah ([`soal_01.py`](./Pertemuan%205/soal/soal_01.py) s.d. [`soal_60.py`](./Pertemuan%205/soal/soal_60.py)) yang mencakup materi aritmatika dasar, percabangan `if-else`, perulangan `while`, fungsi prosedural, dan fungsi return value, disertai modul pembahasan di [PANDUAN_DAN_PEMBAHASAN_SOAL.md](./Pertemuan%205/soal/PANDUAN_DAN_PEMBAHASAN_SOAL.md).
 
+### 🔹 [Pertemuan 6: Struktur Data List & Studi Kasus](./Pertemuan%206/)
+- `pengenalan_list.py`: Pengenalan struktur data `list` (angka, string, campuran, float, *nested list*) serta pengaksesan elemen melalui indeks positif dan negatif.
+- `manbahkan_list.py`: Operasi dasar manipulasi elemen list (`append`, `remove`), pengecekan panjang dengan `len()`, dan iterasi elemen menggunakan `for`.
+- `latihan2.py`: Latihan program menu interaktif sederhana untuk pengelolaan daftar barang (lihat, tambah, hapus).
+- `main.py`: Aplikasi menu interaktif pengelolaan daftar buku dengan operasi tambah, hapus, dan lihat daftar buku.
+- `Soal/`: Kumpulan 20 latihan soal list ([`soal_61.py`](./Pertemuan%206/Soal/soal_61.py) s.d. [`soal_80.py`](./Pertemuan%206/Soal/soal_80.py)) dari [soal.pdf](./Pertemuan%206/Soal/soal.pdf) disertai modul pembahasan di [PANDUAN_DAN_PEMBAHASAN_SOAL.md](./Pertemuan%206/Soal/PANDUAN_DAN_PEMBAHASAN_SOAL.md).
+
+### 🔹 [Responsi UTS](./Responsi/)
+- [Soal_Responsi_UTS_Puncak_Adventure_Terurut.pdf](./Responsi/Soal_Responsi_UTS_Puncak_Adventure_Terurut.pdf): Lembar soal studi kasus sistem kasir penyewaan alat outdoor *Puncak Adventure* (integrasi fungsi, percabangan, perulangan `while`/`for`, dan `list`).
+
+### 🔹 [Pertemuan 8: Modularisasi File & Fungsi Import](./Pertemuan%208/)
+- `pengenalan/`: Pengenalan dasar pemanggilan fungsi dari modul terpisah (`pesan.py`) menggunakan `from ... import ...` di `main.py`.
+- `kalkulator/`: Program kalkulator interaktif modular yang memisahkan fungsi operasi aritmatika (`rumus.py`), tampilan menu (`pesan.py`), dan alur utama (`main.py`).
+- `buku/`: Aplikasi pengelolaan daftar buku interaktif modular (`Rak.py` untuk operasi rak buku, `pesan.py` untuk menu/pesan, dan `main.py`).
+- `nilai/`: Program rekap nilai mahasiswa modular (`nilai.py` untuk perhitungan rata-rata dan predikat, `pesan.py` untuk cetak hasil, dan `main.py`).
+- `challenge/`: Solusi studi kasus [challenge.pdf](./Pertemuan%208/challenge.pdf) (program perhitungan Indeks Massa Tubuh / BMI menggunakan modul `bmi.py`, `pesan.py`, dan `main.py`).
+
 ---
 
 ## 🚀 Cara Menjalankan Program
@@ -54,6 +71,8 @@ Pastikan Anda telah menginstal **Python 3.x** di komputer Anda.
    python "Pertemuan 5/fungsi.py"
    python "Pertemuan 5/challenge.py"
    python "Pertemuan 5/soal/soal_01.py"
+   python "Pertemuan 6/main.py"
+   python "Pertemuan 8/challenge/main.py"
    ```
 
 ---
