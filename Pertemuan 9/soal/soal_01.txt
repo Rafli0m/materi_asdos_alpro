@@ -1,0 +1,16 @@
+SOAL 1: KALKULATOR PEMBAGIAN DUA ANGKA
+
+Buatlah program Python sederhana untuk menghitung hasil pembagian dua angka
+secara berulang hingga pengguna memilih keluar.
+
+Ketentuan program:
+1. Tampilkan menu untuk menghitung pembagian (1) atau keluar dari program (2).
+2. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+3. Saat pengguna memilih menu hitung pembagian, minta dua angka desimal (float):
+   pembilang dan penyebut.
+4. Gunakan try-except untuk menangani ValueError jika input bukan angka,
+   tampilkan pesan yang jelas, dan biarkan program tetap berjalan.
+5. Gunakan except ZeroDivisionError untuk menangani pembagian dengan angka 0.
+6. Gunakan else untuk menampilkan hasil pembagian (2 angka di belakang koma)
+   hanya jika tidak terjadi error.
+7. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa menu tidak valid.

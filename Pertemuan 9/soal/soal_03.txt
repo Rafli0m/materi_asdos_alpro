@@ -1,0 +1,21 @@
+SOAL 3: REKAP DAN RATA-RATA NILAI TUGAS MAHASISWA
+
+Buatlah program Python sederhana untuk mencatat nilai tugas mahasiswa ke dalam
+list dan menghitung rata-ratanya.
+
+Ketentuan program:
+1. Siapkan list kosong bernama `daftar_nilai = []`.
+2. Tampilkan menu: (1) Tambah Nilai, (2) Hitung Rata-Rata, dan (3) Keluar.
+3. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+4. Saat memilih Tambah Nilai:
+   - Minta input nilai berupa bilangan bulat (0 sampai 100).
+   - Tangani ValueError jika input bukan bilangan bulat.
+   - Tolak nilai kurang dari 0 atau lebih dari 100 menggunakan percabangan.
+   - Jika valid, masukkan ke `daftar_nilai`.
+5. Saat memilih Hitung Rata-Rata:
+   - Hitung rata-rata dengan `sum(daftar_nilai) / len(daftar_nilai)`.
+   - Gunakan try-except untuk menangani ZeroDivisionError jika `daftar_nilai`
+     masih kosong.
+   - Gunakan finally untuk selalu menampilkan pesan bahwa pengecekan rata-rata
+     telah selesai.
+6. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa menu tidak valid.

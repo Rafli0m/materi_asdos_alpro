@@ -1,0 +1,23 @@
+SOAL 2: PENCARIAN BUKU PERPUSTAKAAN BERDASARKAN NOMOR URUT
+
+Buatlah program Python untuk mencari judul buku perpustakaan berdasarkan nomor
+urut. Data judul buku disimpan dalam sebuah list.
+
+Contoh data awal: ["Algoritma Dasar", "Belajar Python", "Struktur Data"].
+Nomor urut buku dimulai dari 1, sehingga buku pertama adalah nomor 1 dan
+buku ketiga adalah nomor 3.
+
+Ketentuan program:
+1. Tampilkan menu untuk mencari buku atau keluar dari program.
+2. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+3. Saat pengguna memilih pencarian, tampilkan daftar buku terlebih dahulu,
+   satu judul per baris beserta nomor urutnya.
+4. Minta nomor urut dan tampilkan judul buku yang sesuai.
+5. Gunakan try-except untuk menangani IndexError jika nomor urut melebihi
+   jumlah buku. Tampilkan pesan yang jelas dan biarkan program tetap berjalan.
+6. Gunakan finally untuk selalu menampilkan pesan bahwa pencarian selesai,
+   baik buku ditemukan maupun tidak.
+7. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa menu tidak valid.
+8. Jika input nomor urut bukan bilangan bulat, tangani ValueError dengan pesan
+   yang sesuai.
+9. Tolak nomor urut kurang dari 1 dengan percabangan.
