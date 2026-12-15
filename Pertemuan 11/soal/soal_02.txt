@@ -1,0 +1,20 @@
+SOAL 2: PROGRAM UNDIAN DOORPRIZE SEDERHANA
+
+Buatlah program Python untuk mengundi pemenang doorprize dari daftar peserta
+menggunakan library bawaan random. Daftar peserta awal disimpan dalam sebuah
+list, yaitu ["Budi", "Siti", "Andi", "Dewi", "Rizky"].
+
+Ketentuan program:
+1. Impor library random untuk memilih satu pemenang secara acak dari list
+   peserta.
+2. Tampilkan menu untuk melihat daftar peserta, menambah peserta baru, mengundi
+   pemenang, atau keluar dari program.
+3. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+4. Buat fungsi cetak_menu() untuk menampilkan pilihan menu utama.
+5. Buat fungsi tampilkan_peserta(daftar_peserta) untuk menampilkan seluruh nama
+   peserta beserta nomor urutnya.
+6. Buat fungsi undi_pemenang(daftar_peserta) yang mengembalikan satu nama
+   peserta terpilih secara acak.
+7. Jika pengguna memasukkan nama kosong saat menambah peserta, tampilkan pesan
+   bahwa nama tidak boleh kosong tanpa menghentikan program.
+8. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa pilihan tidak valid.

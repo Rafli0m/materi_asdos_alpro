@@ -1,0 +1,19 @@
+SOAL 3: PROGRAM KUIS PENJUMLAHAN ACAK
+
+Buatlah program Python untuk kuis penjumlahan dua bilangan acak menggunakan
+library bawaan random.
+
+Ketentuan program:
+1. Impor library random untuk menghasilkan dua bilangan bulat acak antara 1
+   sampai 20.
+2. Tampilkan menu untuk menjawab soal baru atau keluar dari program.
+3. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+4. Buat fungsi cetak_menu() untuk menampilkan pilihan menu utama.
+5. Buat fungsi cek_jawaban(angka1, angka2, jawaban) yang mengembalikan hasil
+   ("Benar" jika jawaban sesuai hasil penjumlahan, atau "Salah" jika tidak).
+6. Saat pengguna memilih menjawab soal, tampilkan soal penjumlahan, minta input
+   jawaban pengguna, lalu tampilkan hasilnya beserta jawaban yang benar jika
+   salah.
+7. Gunakan try-except ValueError agar jika pengguna memasukkan selain angka,
+   program menampilkan pesan input tidak valid tanpa berhenti paksa.
+8. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa pilihan tidak valid.

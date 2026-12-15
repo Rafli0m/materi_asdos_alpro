@@ -12,3 +12,8 @@ __pycache__/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Soal latihan privat (tidak di-upload ke GitHub)
+Pertemuan 11/soal/soal_04.txt
+Pertemuan 11/soal/soal_04.py
+

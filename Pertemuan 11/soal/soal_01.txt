@@ -1,0 +1,20 @@
+SOAL 1: PROGRAM TEBAK LEMPAR KOIN
+
+Buatlah program Python untuk permainan menebak hasil lempar koin melawan komputer
+menggunakan library bawaan random. Sisi koin disimpan dalam sebuah list, yaitu
+["gambar", "angka"].
+
+Ketentuan program:
+1. Impor library random untuk menentukan hasil lemparan koin secara acak dari
+   list sisi koin (misalnya menggunakan indeks acak atau random.choice).
+2. Tampilkan menu untuk mulai bermain atau keluar dari program.
+3. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+4. Buat fungsi cetak_menu() untuk menampilkan pilihan menu utama.
+5. Buat fungsi cek_hasil(tebakan, hasil_koin) yang mengembalikan hasil
+   permainan ("Benar" jika tebakan sama dengan hasil koin, atau "Salah" jika
+   berbeda).
+6. Saat pengguna memilih bermain, minta input tebakan pemain ("gambar" atau
+   "angka"), lalu tampilkan tebakan pemain, hasil koin, dan hasil akhirnya.
+7. Jika input tebakan tidak termasuk dalam ["gambar", "angka"], tampilkan pesan
+   bahwa pilihan tidak valid tanpa menghentikan program.
+8. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa pilihan tidak valid.
