@@ -49,6 +49,27 @@ Repository ini berisi kode sumber modul praktikum dan penyelesaian tugas/challen
 - `nilai/`: Program rekap nilai mahasiswa modular (`nilai.py` untuk perhitungan rata-rata dan predikat, `pesan.py` untuk cetak hasil, dan `main.py`).
 - `challenge/`: Solusi studi kasus [challenge.pdf](./Pertemuan%208/challenge.pdf) (program perhitungan Indeks Massa Tubuh / BMI menggunakan modul `bmi.py`, `pesan.py`, dan `main.py`).
 
+### 🔹 [Pertemuan 9: Handling Error (Penanganan Error)](./Pertemuan%209/)
+- `01_try_except_dasar.py`: Pengenalan penyebab program *crash* dan pencegahan dasar menggunakan `try - except`.
+- `02_error_spesifik.py`: Menangkap jenis error spesifik (`ValueError`, `ZeroDivisionError`, dan `Exception as e`).
+- `03_else_dan_finally.py`: Memahami alur lengkap blok `try - except - else - finally`.
+- `04_validasi_while_true.py`: Validasi input berulang dengan `while True` serta penanganan `KeyboardInterrupt`.
+- `05_index_error_dan_raise.py`: Menangani `IndexError` pada `list` dan memicu error logika dengan `raise ValueError(...)`.
+- `06_studi_kasus_fungsi_menu.py`: Studi kasus aplikasi Kasir Kantin Aman (gabungan fungsi, `list`, menu `while True`, dan *error handling*).
+- `soal/`: Kumpulan 3 soal latihan ([`soal_01.py`](./Pertemuan%209/soal/soal_01.py) s.d. [`soal_03.py`](./Pertemuan%209/soal/soal_03.py)) beserta teks soal `.txt` dan pembahasan di [SOAL_DAN_PEMBAHASAN.md](./Pertemuan%209/soal/SOAL_DAN_PEMBAHASAN.md).
+
+### 🔹 [Pertemuan 10: Operasi File Eksternal (`.txt`)](./Pertemuan%2010/)
+- [Modul_Pertemuan_10_File_Eksternal.md](./Pertemuan%2010/Modul_Pertemuan_10_File_Eksternal.md): Modul praktikum lengkap operasi file teks (`with open`, mode `"r"`, `"w"`, `"a"`, `readlines()`, `write()`, `.strip()`, `.split()`).
+- `buku_tamu.py` & `tamu.txt`: Program buku tamu berbasis menu untuk membaca dan menambahkan daftar pengunjung (solusi [Soal_Buku_Tamu.md](./Pertemuan%2010/Soal_Buku_Tamu.md)).
+- `Mahasiswa.py` & `data_mahasiswa.txt`: Program rekap data nilai mahasiswa terstruktur (`Nama,Nilai`) lengkap dengan status kelulusan dan perhitungan rata-rata.
+
+### 🔹 [Pertemuan 11: Penggunaan Library `random`](./Pertemuan%2011/)
+- [Modul_Pertemuan_11_Library_Random.md](./Pertemuan%2011/Modul_Pertemuan_11_Library_Random.md): Modul praktikum library bawaan `random` (`randint()`, `choice()`, `sample()`, `shuffle()`, praktik terbimbing, studi kasus, latihan mandiri, dan *common pitfalls*).
+- `acak_dadu.py`: Program simulasi lempar dadu sederhana menggunakan `random.randint(1, 6)`.
+- `tebak_angka.py`: Program permainan tebak angka `1–100` dengan penghitung percobaan dan validasi `try - except ValueError`.
+- `undian_nama.py`: Program undian & pengacakan daftar nama peserta menggunakan `random.choice()`, `random.sample()`, dan `random.shuffle()`.
+- `soal/`: Kumpulan 3 soal latihan ([`soal_01.py`](./Pertemuan%2011/soal/soal_01.py) s.d. [`soal_03.py`](./Pertemuan%2011/soal/soal_03.py)) beserta deskripsi soalnya (`soal_01.txt` s.d. `soal_03.txt`).
+
 ---
 
 ## 🚀 Cara Menjalankan Program
@@ -73,6 +94,18 @@ Pastikan Anda telah menginstal **Python 3.x** di komputer Anda.
    python "Pertemuan 5/soal/soal_01.py"
    python "Pertemuan 6/main.py"
    python "Pertemuan 8/challenge/main.py"
+   python "Pertemuan 9/06_studi_kasus_fungsi_menu.py"
+   python "Pertemuan 9/soal/soal_01.py"
+   python "Pertemuan 11/acak_dadu.py"
+   python "Pertemuan 11/tebak_angka.py"
+   python "Pertemuan 11/undian_nama.py"
+   python "Pertemuan 11/soal/soal_01.py"
+   ```
+   Khusus **Pertemuan 10**, jalankan dari dalam folder `Pertemuan 10` agar file `.txt` dapat terbaca:
+   ```bash
+   cd "Pertemuan 10"
+   python buku_tamu.py
+   python Mahasiswa.py
    ```
 
 ---
