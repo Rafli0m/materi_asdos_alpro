@@ -1,0 +1,2 @@
+LDR-315|Budi|Express|6|54000
+LDR-108|Siti|Reguler|3|18000
